@@ -1,0 +1,458 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practical AI Desk helps small businesses, freelancers and creators discover useful AI tools, honest reviews and practical ways to work smarter.">
+  <title>Practical AI Desk | Work Smarter with Practical AI</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #5e687a;
+      --paper: #f7f8fb;
+      --blue: #315efb;
+      --navy: #101827;
+      --mint: #dff7ed;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, Arial, sans-serif;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header, footer { background: var(--navy); color: white; }
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { font-weight: 800; color: white; font-size: 1.15rem; }
+    .brand span { color: #8ee2bd; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: #dbe3f1; }
+    .hero {
+      padding: 82px 0;
+      background: radial-gradient(ellipse at 85% 20%, #273c69, transparent 38%), var(--navy);
+      color: white;
+    }
+    .eyebrow {
+      color: #9be6c4;
+      text-transform: uppercase;
+      letter-spacing: 1.7px;
+      font-size: .76rem;
+      font-weight: 800;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.6rem);
+      line-height: 1.06;
+      letter-spacing: -2px;
+      max-width: 780px;
+      margin: 18px 0;
+    }
+    .hero p { font-size: 1.15rem; color: #d4dceb; max-width: 650px; }
+    .cta {
+      display: inline-block;
+      background: #8ee2bd;
+      color: #10251e;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+    section { padding: 68px 0; }
+    .section-head { max-width: 690px; margin-bottom: 28px; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; }
+    .muted, .section-head p, .card p { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e5e9f0;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 28px rgba(23,32,51,.04);
+    }
+    .icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      background: #eef2ff;
+      border-radius: 14px;
+      font-size: 1.35rem;
+    }
+    .feature {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 28px;
+      align-items: center;
+      background: white;
+      border: 1px solid #e5e9f0;
+      border-radius: 26px;
+      padding: 32px;
+    }
+    .feature-note {
+      background: var(--mint);
+      padding: 24px;
+      border-radius: 18px;
+      color: #164332;
+    }
+    .pill {
+      display: inline-block;
+      background: #edf1ff;
+      color: #2949c8;
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: .78rem;
+      font-weight: 800;
+    }
+    .about { background: white; }
+    .disclosure {
+      background: white;
+      border: 1px solid #e5e9f0;
+      border-radius: 16px;
+      padding: 20px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    footer { padding: 30px 0; font-size: .9rem; color: #cbd4e2; }
+    @media(max-width:760px) {
+      .nav { padding: 18px 0; align-items: flex-start; flex-direction: column; }
+      .grid, .feature { grid-template-columns: 1fr; }
+      .hero { padding: 62px 0; }
+      .wrap { width: calc(100% - 32px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">Practical <span>AI</span> Desk</a>
+      <nav aria-label="Main navigation">
+        <a href="#categories">Explore tools</a>
+        <a href="#featured">Featured</a>
+        <a href="#about">About</a>
+        <a href="#disclosure">Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Useful AI. Real-world work.</div>
+        <h1>Work smarter. Discover better AI tools.</h1>
+        <p>Practical AI Desk helps small-business owners, freelancers and creators find useful AI software, understand what it does, and decide whether it fits their work.</p>
+        <a class="cta" href="#categories">Explore AI tool categories</a>
+      </div>
+    </section>
+
+    <section id="categories">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Find tools for the work you do</h2>
+          <p>We focus on practical use cases, clear explanations and tools that can make everyday work easier.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">🎙️</div>
+            <h3>AI voice &amp; audio</h3>
+            <p>Explore voice generation, narration, transcription and audio tools for content and business.</p>
+          </article>
+          <article class="card">
+            <div class="icon">✍️</div>
+            <h3>AI writing &amp; content</h3>
+            <p>Discover tools for drafting, editing, research, marketing content and creative workflows.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚙️</div>
+            <h3>AI productivity</h3>
+            <p>Find assistants and automations that help organize tasks and reduce repetitive work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Tool spotlight</h2>
+          <p>A starting point for exploring AI software. We will add detailed reviews and hands-on guides as the site grows.</p>
+        </div>
+        <div class="feature">
+          <div>
+            <span class="pill">Voice &amp; audio</span>
+            <h2>Explore AI voice tools</h2>
+            <p class="muted">AI voice platforms can help creators, educators and businesses produce narration, voiceovers and spoken content. Before choosing one, compare voice quality, language support, usage rights, pricing and the terms that apply to your intended use.</p>
+            <p><strong>First platform to review:</strong> ElevenLabs</p>
+            <p class="muted">We will publish an independent, practical review here. Any referral link will be added only if the site is accepted into the provider's affiliate program.</p>
+          </div>
+          <aside class="feature-note">
+            <h3>Our review approach</h3>
+            <p>We aim to explain who a tool is for, what it does well, its limitations, pricing considerations and useful alternatives—so you can make an informed choice.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>About Practical AI Desk</h2>
+          <p>AI software changes quickly, and choosing the right tool can be confusing. Practical AI Desk is being built to make that process clearer with straightforward guides, transparent reviews and useful examples for people doing real work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="disclosure">
+      <div class="wrap">
+        <h2>Affiliate disclosure</h2>
+        <div class="disclosure">Practical AI Desk may use affiliate links in the future. If you purchase through an eligible link, we may earn a commission at no additional cost to you. We will identify affiliate links when they are added. At present, this page contains no active affiliate links.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Practical AI Desk. Built to make AI easier to understand and use.</div>
+  </footer>
+</body>
+</html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practical AI Desk helps small businesses, freelancers and creators discover useful AI tools, honest reviews and practical ways to work smarter.">
+  <title>Practical AI Desk | Work Smarter with Practical AI</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #5e687a;
+      --paper: #f7f8fb;
+      --blue: #315efb;
+      --navy: #101827;
+      --mint: #dff7ed;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, Arial, sans-serif;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header, footer { background: var(--navy); color: white; }
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { font-weight: 800; color: white; font-size: 1.15rem; }
+    .brand span { color: #8ee2bd; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: #dbe3f1; }
+    .hero {
+      padding: 82px 0;
+      background: radial-gradient(ellipse at 85% 20%, #273c69, transparent 38%), var(--navy);
+      color: white;
+    }
+    .eyebrow {
+      color: #9be6c4;
+      text-transform: uppercase;
+      letter-spacing: 1.7px;
+      font-size: .76rem;
+      font-weight: 800;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.6rem);
+      line-height: 1.06;
+      letter-spacing: -2px;
+      max-width: 780px;
+      margin: 18px 0;
+    }
+    .hero p { font-size: 1.15rem; color: #d4dceb; max-width: 650px; }
+    .cta {
+      display: inline-block;
+      background: #8ee2bd;
+      color: #10251e;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+    section { padding: 68px 0; }
+    .section-head { max-width: 690px; margin-bottom: 28px; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; }
+    .muted, .section-head p, .card p { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e5e9f0;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 28px rgba(23,32,51,.04);
+    }
+    .icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      background: #eef2ff;
+      border-radius: 14px;
+      font-size: 1.35rem;
+    }
+    .feature {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 28px;
+      align-items: center;
+      background: white;
+      border: 1px solid #e5e9f0;
+      border-radius: 26px;
+      padding: 32px;
+    }
+    .feature-note {
+      background: var(--mint);
+      padding: 24px;
+      border-radius: 18px;
+      color: #164332;
+    }
+    .pill {
+      display: inline-block;
+      background: #edf1ff;
+      color: #2949c8;
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: .78rem;
+      font-weight: 800;
+    }
+    .about { background: white; }
+    .disclosure {
+      background: white;
+      border: 1px solid #e5e9f0;
+      border-radius: 16px;
+      padding: 20px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    footer { padding: 30px 0; font-size: .9rem; color: #cbd4e2; }
+    @media(max-width:760px) {
+      .nav { padding: 18px 0; align-items: flex-start; flex-direction: column; }
+      .grid, .feature { grid-template-columns: 1fr; }
+      .hero { padding: 62px 0; }
+      .wrap { width: calc(100% - 32px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">Practical <span>AI</span> Desk</a>
+      <nav aria-label="Main navigation">
+        <a href="#categories">Explore tools</a>
+        <a href="#featured">Featured</a>
+        <a href="#about">About</a>
+        <a href="#disclosure">Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Useful AI. Real-world work.</div>
+        <h1>Work smarter. Discover better AI tools.</h1>
+        <p>Practical AI Desk helps small-business owners, freelancers and creators find useful AI software, understand what it does, and decide whether it fits their work.</p>
+        <a class="cta" href="#categories">Explore AI tool categories</a>
+      </div>
+    </section>
+
+    <section id="categories">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Find tools for the work you do</h2>
+          <p>We focus on practical use cases, clear explanations and tools that can make everyday work easier.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">🎙️</div>
+            <h3>AI voice &amp; audio</h3>
+            <p>Explore voice generation, narration, transcription and audio tools for content and business.</p>
+          </article>
+          <article class="card">
+            <div class="icon">✍️</div>
+            <h3>AI writing &amp; content</h3>
+            <p>Discover tools for drafting, editing, research, marketing content and creative workflows.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚙️</div>
+            <h3>AI productivity</h3>
+            <p>Find assistants and automations that help organize tasks and reduce repetitive work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Tool spotlight</h2>
+          <p>A starting point for exploring AI software. We will add detailed reviews and hands-on guides as the site grows.</p>
+        </div>
+        <div class="feature">
+          <div>
+            <span class="pill">Voice &amp; audio</span>
+            <h2>Explore AI voice tools</h2>
+            <p class="muted">AI voice platforms can help creators, educators and businesses produce narration, voiceovers and spoken content. Before choosing one, compare voice quality, language support, usage rights, pricing and the terms that apply to your intended use.</p>
+            <p><strong>First platform to review:</strong> ElevenLabs</p>
+            <p class="muted">We will publish an independent, practical review here. Any referral link will be added only if the site is accepted into the provider's affiliate program.</p>
+          </div>
+          <aside class="feature-note">
+            <h3>Our review approach</h3>
+            <p>We aim to explain who a tool is for, what it does well, its limitations, pricing considerations and useful alternatives—so you can make an informed choice.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>About Practical AI Desk</h2>
+          <p>AI software changes quickly, and choosing the right tool can be confusing. Practical AI Desk is being built to make that process clearer with straightforward guides, transparent reviews and useful examples for people doing real work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="disclosure">
+      <div class="wrap">
+        <h2>Affiliate disclosure</h2>
+        <div class="disclosure">Practical AI Desk may use affiliate links in the future. If you purchase through an eligible link, we may earn a commission at no additional cost to you. We will identify affiliate links when they are added. At present, this page contains no active affiliate links.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Practical AI Desk. Built to make AI easier to understand and use.</div>
+  </footer>
+</body>
+</html>
